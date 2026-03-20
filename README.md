@@ -18,7 +18,7 @@ make
 Run the raytracer:
 
 ```
-./illumination <width> <height> <input.scene> <output.ppm>
+./Raytracing <width> <height> <input.scene> <output.ppm>
 ```
 
 - `width` and `height` are the pixel dimensions of the output image
@@ -28,7 +28,7 @@ Run the raytracer:
 Example:
 
 ```
-./illumination 1000 1000 test.scene output.ppm
+./Raytracing 1000 1000 test.scene output.ppm
 ```
 
 # Known Issues
